@@ -40,7 +40,7 @@ words.
 
 | From | What we took |
 |---|---|
-| [Cinetic](https://github.com/Leonxlnx/cinetic) by Leonxlnx | One thing to read at a time, held until it is read. Fast entrances. No blank screen between scenes. |
+| [Cinetic](https://github.com/Leonxlnx/cinetic) by Leonxlnx | One thing to read at a time, held until it is read. Fast entrances. No blank screen between scenes. A shape that breaks apart and lands as the next one. |
 | [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill) by LottieFiles | One main movement at a time, with the next one starting after it. |
 | [claude-motion-design](https://github.com/howseen-ai/claude-motion-design) by howseen-ai | One thing moves at a time. |
 

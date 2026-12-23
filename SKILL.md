@@ -51,6 +51,10 @@ function draw(seconds) {
 
 Eyes go where the movement is. Use that on purpose.
 
+**To carry the eyes from one place to another, move one thing between them.** For example, a shape breaks
+into small pieces that fly over and land as the next shape. Use it only where the eyes have to travel. It
+leaves on a beat and lands on a beat, and it never crosses words someone is reading.
+
 - **What matters is what moves.** Everything else is still by the time it arrives.
 - **One thing moves at a time.** If two things start together, let one finish, then start the other
   on the next beat.
