@@ -13,7 +13,8 @@ polished with them, one idea at a time.
 - Takes a video from one sentence to a beat map, to stills, to a film that plays in the browser.
 - Keeps every cut and hit on the music.
 - Controls where people look, so the words get read.
-- Polishes one change at a time, with a before and after for each.
+- Polishes one change at a time: watch before, watch after, say keep or drop, next.
+- Comes with the [viewer](viewer/README.md) we do that in: one page, no installs, no exports.
 
 ## Use it
 

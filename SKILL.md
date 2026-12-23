@@ -32,8 +32,8 @@ They are defaults. The person directing the video wins over every rule here.
    and nothing remembered between frames. Then any moment can be checked, compared and replayed.
 7. **Let the music be the clock.** Read the time from the sound that is playing and draw that moment. A
    separate clock drifts.
-8. **Put it in a page with play, a timeline and a button for each scene.** Watch it with sound, then
-   polish it one change at a time, as in part 6.
+8. **Put it in the viewer** ([viewer/](viewer/README.md)): play, a timeline, a button for each scene, and
+   before and after for each change. Watch it with sound, then polish it as in part 6.
 
 ```js
 const FIRST_BEAT = 0.44; // seconds, measured from the track
@@ -122,9 +122,30 @@ fix that first.
 
 This part is for whoever does the work, person or AI.
 
-- **Change one thing at a time.** Show it, get a keep or a drop, then do the next.
-- **Make every change easy to compare and undo.** A before and after switch on the exact moment beats
-  any description of it.
+### The loop: show, keep or drop, next
+
+This is the recommended way to edit. The director watches and decides. They never have to read code or
+wait for an export.
+
+1. **Put the film in the viewer** ([viewer/](viewer/README.md)), and send the same link or file every time.
+2. **Suggest one small change** and say in a sentence what the viewer will see. A few unrelated ones can
+   wait side by side, each with its own buttons.
+3. **Put it on trial.** The old way and the new way are both in the film, behind one switch. "Watch before"
+   and "Watch after" replay only that moment, with sound.
+4. **Get one word: keep or drop.** No reason is needed. "It's a feeling thing" is a real answer.
+5. **Keep:** the new way becomes the film and the old code goes. **Drop:** the new code goes and the film is
+   exactly as it was. Never leave a dropped idea half in.
+6. **Write it down,** the drops too, so nobody suggests them again.
+7. **Then show the next one.**
+
+- **A drop often holds a better idea.** "Before is better, it happens too early" is a timing note. Put the
+  same idea back on trial with that fixed.
+- **When the director names the exact change, just make it.** Trials are for suggestions and for doubts.
+- **Know when to stop.** When "before" keeps winning, the film is nearly done. Suggest one full watch
+  with sound, and fix only what still bothers them.
+
+### Rules for every change
+
 - **Change only what was named.** A comment on one scene is not permission to redesign another.
 - **Never drop a detail silently.** If a zoom, a grain or a sound cue has to go, say so.
 - **Liking an idea is not asking for it.** "I like that" about a rule or a suggestion doesn't put it in
@@ -137,8 +158,7 @@ This part is for whoever does the work, person or AI.
 - **Watch it with sound, at full speed.** Stills show layout. They don't show timing.
 - **Check the sound every time.** Play, pause, jump and replay. A film that sometimes opens silent is
   broken.
-- **Work in a live page, not in exports.** Something that plays in the browser can be judged in seconds.
-  Export a video, or make other shapes and sizes, only when asked.
+- **Export a video, or make other shapes and sizes, only when asked.** A live page can be judged in seconds.
 - **Explain in plain words.** When asked what a moment does, say what the viewer sees, in order. Skip
   the code and the screenshots.
 - **Say so when a request would make it worse,** give the reason, then do what the director decides.
@@ -164,12 +184,12 @@ If the film is drawn from a time (`draw(seconds)`), one flag is enough:
 
 ```js
 // Off is the film as it was. On is the one change being judged.
-const rings = window.isTrying ? 1 : 4;
+const rings = window.isTrying('rings') ? 1 : 4;
 ```
 
-Put two buttons under the film, "before" and "after". Each sets the flag, jumps to a moment before the
-change and stops shortly after it. Keep: delete the old value. Drop: delete the new one. Then the flag
-is free for the next idea.
+The [viewer](viewer/README.md) has the two buttons ready. Each sets the flag, jumps to a moment before the
+change and stops shortly after it. Give every change its own name, `window.isTrying('rings')`, and take it
+out once it is kept or dropped.
 
 ## Review checklist
 
