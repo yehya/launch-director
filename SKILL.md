@@ -129,6 +129,12 @@ fix that first.
 - **Centre what matters,** and check it by measuring, not by eye alone.
 - **Let a scene change how it feels.** Start under pressure and end in relief: dark to light, crowded
   to empty, loud to calm. The feeling is the point, the effect is only how you get there.
+- **Lay it out for every screen it plays on.** People watch on a phone, in a feed and on a laptop. Don't shrink
+  the wide picture into a tall one, and don't crop it. Give upright screens their own layout: words on two lines,
+  a mark above its word instead of beside it, one big phone instead of three small ones. Everything should fill
+  the space it has. Movement, words and beats stay the same in every shape.
+- **In a chat, each side keeps its own edge.** Yours hugs the right, the answer hugs the left. Pulled towards the
+  middle on a narrow screen, both look like they come from the same person.
 - **Keep small print off the film.** Notes and explanations go beside it. That only works if what is on
   screen is honest to begin with.
 
@@ -214,6 +220,7 @@ out once it is kept or dropped.
 - [ ] The picture is quiet where the music is quiet.
 - [ ] No blank screen between scenes.
 - [ ] Nothing was lost while polishing, and nothing unasked was added.
+- [ ] It fills the frame on a phone, in a 4:5 feed and on a wide screen, and the last line can be read on each.
 - [ ] Every icon and picture belongs to the same set.
 - [ ] Sound plays from the first beat, and after a jump.
 - [ ] Every claim on screen is true.
