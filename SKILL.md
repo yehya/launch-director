@@ -66,6 +66,8 @@ leaves on a beat and lands on a beat, and it never crosses words someone is read
   beat and let the new one appear in place.
 - **Every effect needs a reason.** A glow or a pop belongs where something is easy to miss. Where the moment is
   already clear, it is decoration, and clean is better.
+- **When everything changes at once, make the words land.** If a line changes together with the colours or the
+  scene, let it start a little bigger and settle, or it is missed.
 - **One accent per hit.** One ring, one flash or one pop. A glow, a jump and an outline together is too much. Not another on every beat while people are
   reading.
 
