@@ -78,6 +78,8 @@ fix that first.
 - **Never land between beats.** Words and big moments arrive on a beat. If two things need to be apart,
   move the second one a whole beat, not half.
 - **Start on the first beat.** The opening hits from beat one, not after a warm-up.
+- **Come in the way the music does.** A drop smacks, so cut to it hard on the beat, with nothing sliding
+  or growing in. A silence arrives smoothly, so ease into it.
 - **When the music stops, the picture stops.** The quieter the silence, the harder the drop.
 - **Hard stops and stillness are tools,** not mistakes.
 - **Shake and thump only on real drum hits,** as strong as the drum is, and only in a few chosen
