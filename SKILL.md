@@ -53,7 +53,7 @@ Eyes go where the movement is. Use that on purpose.
 
 - **What matters is what moves.** Everything else is still by the time it arrives.
 - **One thing moves at a time.** If two things start together, let one finish, then start the other
-  half a beat later.
+  on the next beat.
 - **One thing to read at a time.** Hold it until a first-time viewer has read it.
 - **Words that must be read don't travel.** They appear where they will be read, with a small rise at
   most. Never make the eye chase a line of text.
@@ -71,6 +71,8 @@ fix that first.
   entrance, cut and hit gets a beat number, never a loose time in seconds.
 - **The hit lands on the beat; it does not start there.** A wave that crosses the frame crosses the
   middle on the beat.
+- **Never land between beats.** Words and big moments arrive on a beat. If two things need to be apart,
+  move the second one a whole beat, not half.
 - **Start on the first beat.** The opening hits from beat one, not after a warm-up.
 - **When the music stops, the picture stops.** The quieter the silence, the harder the drop.
 - **Hard stops and stillness are tools,** not mistakes.
@@ -146,7 +148,7 @@ These worked in one 55 second film at 128 beats a minute. Adjust by eye.
 | A message or card appearing | 0.2 to 0.3 s, fast then soft, rising 40 to 70 px on a 1080 px high frame |
 | A big word settling | from 106% to 100% size in 0.25 s |
 | A wipe between screens | 0.15 to 0.25 s |
-| A second thing following the first | half a beat later |
+| A second thing following the first | on the next beat |
 | Slow push in | about 1% a second |
 | Film grain | 3 to 4% strength |
 
