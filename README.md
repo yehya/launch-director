@@ -3,6 +3,8 @@
 The skill for launch, promo and marketing videos that don't look AI-made. For AI coding agents, and for
 people who direct them.
 
+![The viewer, with a button to watch before and a button to watch after](pictures/cover.png)
+
 **Hit on the beat, then hold still so it can be read.**
 
 These are the rules we make our videos by at [Gladius](https://gladius.today). Our launch film was
