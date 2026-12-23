@@ -131,9 +131,13 @@ fix that first.
   to empty, loud to calm. The feeling is the point, the effect is only how you get there.
 - **Lay it out for every screen it plays on.** People watch on a phone, in a feed and on a laptop. Don't shrink
   the wide picture into a tall one, and don't crop it. Give upright screens their own layout: words on two lines,
-  a mark above its word instead of beside it, one big phone instead of three small ones. Everything should fill
+  a mark above its word instead of beside it, one big phone instead of three small ones. Everything should use
   the space it has. Movement, words and beats stay the same in every shape.
-- **In a chat, each side keeps its own edge.** Yours hugs the right, the answer hugs the left. Pulled towards the
+- **Leave room at the edges.** Filling a tall screen is not touching its sides. Keep words, cards and bars to
+  about three quarters of the width. Only things that are meant to run off the frame may reach the edge.
+- **The last frame steps down.** The name first, one line under it, then the link, small and faded. If all three
+  shout, none is read. Readable is enough for the link; it doesn't need to compete with the name.
+- **In a chat, each side keeps its own edge.** Yours sits towards the right, the answer towards the left. Pulled towards the
   middle on a narrow screen, both look like they come from the same person.
 - **Keep small print off the film.** Notes and explanations go beside it. That only works if what is on
   screen is honest to begin with.
