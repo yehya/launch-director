@@ -60,10 +60,13 @@ leaves on a beat and lands on a beat, and it never crosses words someone is read
   on the next beat.
 - **One thing to read at a time.** Hold it until a first-time viewer has read it.
 - **Words that must be read don't travel.** They appear where they will be read, with a small rise at
-  most. Never make the eye chase a line of text.
+  most. Never make the eye chase a line of text. The exception is a run of single big words, one per beat:
+  a short, fast slide gives each its own hit, and holding them still felt flat.
 - **Don't scroll the whole screen** to bring in the next message or card. Cut the old one away on the
   beat and let the new one appear in place.
-- **One accent per hit.** One ring, one flash or one pop. Not another on every beat while people are
+- **Every effect needs a reason.** A glow or a pop belongs where something is easy to miss. Where the moment is
+  already clear, it is decoration, and clean is better.
+- **One accent per hit.** One ring, one flash or one pop. A glow, a jump and an outline together is too much. Not another on every beat while people are
   reading.
 
 Test: at any moment, name the one thing that should be looked at. If something else is moving more,
@@ -81,6 +84,10 @@ fix that first.
 - **Come in the way the music does.** A drop smacks, so cut to it hard on the beat, with nothing sliding
   or growing in. A silence arrives smoothly, so ease into it.
 - **When the music stops, the picture stops.** The quieter the silence, the harder the drop.
+- **Arrive early, then hold.** Whatever comes in is home well before the next change. Three objects that took
+  more than a beat felt slow; half a beat felt right.
+- **An effect starts with its cause, never before it.** If the answer changes the room, the room changes as
+  the answer lands.
 - **Hard stops and stillness are tools,** not mistakes.
 - **Shake and thump only on real drum hits,** as strong as the drum is, and only in a few chosen
   places.
@@ -101,6 +108,11 @@ fix that first.
   dead. Slow and at the edges, they don't steal the eye.
 - **A very slow push in** keeps a held screen from feeling frozen.
 - **Film grain and softly shaded edges** belong on the whole film at one level, or not at all.
+- **When the colours or the content change, let the objects stay put.** Moving, fanning out and zooming in on
+  top of that is too much. One slow push in is enough.
+- **Bring things in whole.** An object that arrives as an empty shape, with its content and shadow popping on
+  later, reads as a flicker even when nobody can say why. Step through the first frames to find it.
+- **Small text shimmers in a slow zoom** if it is drawn again at every size. Draw it once, then scale the picture.
 - **No blurred objects flying at the viewer, and no piles** of things landing on each other.
 
 ## 5. Keep one look
@@ -136,7 +148,8 @@ wait for an export.
 5. **Keep:** the new way becomes the film and the old code goes. **Drop:** the new code goes and the film is
    exactly as it was. Never leave a dropped idea half in.
 6. **Write it down,** the drops too, so nobody suggests them again.
-7. **Then show the next one.**
+7. **Turn it into a rule.** If the answer taught you something, add it to these rules now, not at the end.
+8. **Then show the next one.**
 
 - **A drop often holds a better idea.** "Before is better, it happens too early" is a timing note. Put the
   same idea back on trial with that fixed.
