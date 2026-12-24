@@ -57,4 +57,6 @@ an issue and say what you were making.
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+Copyright (c) 2026 Gladius. All rights reserved. You may install it and use it for your own work and your
+clients' work, and the videos you make are yours. You may not sell it, copy it, republish it or build another
+skill from it. The full terms are in [LICENSE](LICENSE).
